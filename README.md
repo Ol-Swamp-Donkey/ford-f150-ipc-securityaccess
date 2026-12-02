@@ -331,6 +331,8 @@ The factory images are stored in black and white, the primary bootloader "adds" 
 
 ![Stock boot-splash animation, reconstructed from the graphics partition](boot_splash.gif)
 
+![Stock boot-splash with color animation, reconstructed from the graphics partition](built_ford_tough_color.gif)
+
 ![Stock boot-splash animation, reconstructed from the graphics partition](splash_FUERZA_FORD.gif)
 
 ![Stock boot-splash animation, reconstructed from the graphics partition](splash_brown_BUILT_FORD_TOUGH.gif)
@@ -340,8 +342,6 @@ The actual colors live in the main processor's firmware (MPC5645S), in palette #
 At boot, the firmware copies palette #76 into the display's lookup table; the display reads numbers from the SPI chip + colors from the palette and marries them → full-color badge.
 Proof: apply palette #76 to the raw frames → clean image (the GIF). Any other palette → noise.
 Takeaway: recoloring = editing 904 bytes of firmware. No code patching.
-
-![Stock boot-splash with color animation, reconstructed from the graphics partition](built_ford_tough_color.gif)
 
 The display pipeline is:
 
